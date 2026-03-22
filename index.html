@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Marketplace Dentistry: Your source for dental implants, cosmetic dentistry and family dentistry serving Vaughan, Maple and Richmond Hill">
+    <title>Marketplace Dentistry | Dental Implants Vaughan | Cosmetic Dentistry</title>
+    <style>
+        :root {
+            --primary: #ffffff;  /* White as primary */
+            --secondary: #f8f9fa; /* Light gray */
+            --accent: #a9c100;   /* Teal accent */
+            --text: #333333;     /* Dark text */
+            --header-bg: #ffffff; /* White header */
+            --footer-bg: #f8f9fa; /* Light gray footer */
+        }
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            margin: 0;
+            padding: 0;
+            background-color: var(--primary);
+        }
+        header {
+            background: var(--header-bg);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            border-bottom: 1px solid #e0e0e0;
+        }
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: var(--text);
+        }
+        .logo span {
+            color: var(--accent);
+        }
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+        nav a {
+            color: var(--text);
+            text-decoration: none;
+            font-weight: 500;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+            transition: color 0.3s ease;
+        }
+        nav a:hover {
+            color: var(--accent);
+        }
+        .hero {
+            background: linear-gradient(rgba(255,255,255,0.9), rgba(255,255,255,0.9)), url('https://marketplacedentistry.ca/wp-content/uploads/2023/10/affordable-dental-implants.webp');
+            background-size: cover;
+            background-position: center;
+            color: var(--text);
+            padding: 6rem 0;
+            text-align: center;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        .btn {
+            display: inline-block;
+            background: var(--accent);
+            color: var(--primary);
+            padding: 1rem 2rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 2rem;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.9rem;
+        }
+        .btn:hover {
+            background: #0096c7;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,180,216,0.3);
+        }
+        section {
+            padding: 4rem 0;
+            background-color: var(--primary);
+        }
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            text-align: center;
+            position: relative;
+            color: var(--text);
+        }
+        h2:after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background-color: var(--accent);
+        }
+        .about-img {
+            display: block;
+            width: 100%;
+            max-width: 1000px;
+            margin: 0 auto 3rem;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border-radius: 8px;
+            border: 1px solid #e0e0e0;
+        }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .service-card {
+            background: var(--primary);
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+            border-top: 4px solid var(--accent);
+            text-align: center;
+            border: 1px solid #e0e0e0;
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        .service-card h3 {
+            color: var(--text);
+            margin-bottom: 1rem;
+        }
+        .service-card i {
+            font-size: 2.5rem;
+            color: var(--accent);
+            margin-bottom: 1rem;
+            display: block;
+        }
+        .contact-block {
+            background: var(--secondary);
+            padding: 3rem;
+            border-radius: 8px;
+            margin: 2rem 0;
+            border: 1px solid #e0e0e0;
+        }
+        .contact-info {
+            margin: 1.5rem 0;
+            font-size: 1.1rem;
+        }
+        .contact-info p {
+            margin-bottom: 0.8rem;
+        }
+        .map {
+            height: 400px;
+            margin: 2rem 0;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border: 1px solid #e0e0e0;
+        }
+        footer {
+            background: var(--footer-bg);
+            color: var(--text);
+            padding: 3rem 0 1rem;
+            border-top: 1px solid #e0e0e0;
+        }
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        .footer-section h3 {
+            color: var(--accent);
+            margin-bottom: 1.5rem;
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .footer-section p {
+            margin-bottom: 0.8rem;
+        }
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid #e0e0e0;
+            font-size: 0.9rem;
+        }
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+                text-align: center;
+            }
+            nav ul {
+                margin-top: 1.5rem;
+                gap: 1rem;
+            }
+            .hero {
+                padding: 4rem 0;
+            }
+            .hero h2 {
+                font-size: 2rem;
+            }
+            section {
+                padding: 3rem 0;
+            }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <div class="logo">Marketplace <span>Dentistry</span></div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="container">
+            <h2>Quality Dental Care in Vaughan</h2>
+            <p>Your source for implants, cosmetic dentistry and family dentistry serving Thornhill, Vaughan, Maple and Richmond Hill</p>
+            <a href="tel:+16478467201" class="btn">Book an Appointment</a>
+        </div>
+    </section>
+
+    <section class="container">
+<h1>Wisdom Teeth Extraction: Ensuring Safe and Comfortable Oral Surgery</h1>
+
+<p>Undergoing <a href="https://marketplacedentistry.ca/wisdom-teeth-extraction/">wisdom teeth extraction</a> is a common dental procedure that many individuals face, usually during their late teens or early twenties. While some people experience no complications, others may encounter pain, overcrowding, or risk of infection due to impacted or misaligned wisdom teeth. Marketplace Dentistry provides professional wisdom teeth extraction services with experienced oral surgeons, modern technology, and personalized care to ensure the procedure is safe, efficient, and as comfortable as possible.</p>
+        <img src="https://marketplacedentistry.ca/wp-content/uploads/2022/12/ceramic-implants.jpg" alt="Modern dental office" class="about-img">
+        <div style="text-align: center; max-width: 800px; margin: 0 auto 3rem;">
+             </div>
+<p>Wisdom teeth, also known as third molars, typically emerge between the ages of 17 and 25. Because of limited space in the jaw, these teeth can become impacted or partially erupted, leading to pain, swelling, and potential damage to adjacent teeth. Early evaluation and professional intervention are crucial for preventing complications and maintaining long-term oral health.</p>
+
+<p>Marketplace Dentistry focuses on providing comprehensive care for wisdom teeth extraction, including detailed oral examinations, digital imaging, and custom treatment plans. Their expert team ensures that each patient receives a tailored approach to the procedure, maximizing safety and comfort during surgery.</p>
+
+<h2>Signs You May Need Wisdom Teeth Extraction</h2>
+
+<p>Knowing when to schedule wisdom teeth extraction can prevent long-term dental issues. Common signs include persistent pain at the back of the mouth, swelling or tenderness in the gums, jaw stiffness, difficulty opening the mouth, and recurring infections. Additionally, impacted wisdom teeth can cause damage to nearby teeth, lead to gum disease, or create alignment issues that affect your bite.</p>
+
+<p>Overcrowding is another major concern. If there isn’t enough room in the jaw for the wisdom teeth to erupt properly, it can lead to misaligned teeth and complications with oral hygiene. Routine dental evaluations and X-rays are essential for diagnosing these issues and planning timely extraction procedures.</p>
+
+<p>Marketplace Dentistry uses advanced imaging technology to assess the position and condition of wisdom teeth. This thorough evaluation allows their dental team to determine the necessity of extraction and to plan the most efficient approach for each patient.</p>
+
+<h2>The Wisdom Teeth Extraction Procedure</h2>
+
+<p>The extraction procedure begins with a comprehensive consultation, during which the oral surgeon examines the patient’s teeth, gums, and jaw structure. Local anesthesia, sedation, or general anesthesia may be used depending on the complexity of the extraction and patient comfort.</p>
+
+<p>For impacted wisdom teeth, the surgeon may need to make small incisions in the gum tissue and, in some cases, remove a portion of the jawbone to access the tooth. Once the teeth are removed, the surgical site is cleaned, and stitches may be placed to support proper healing. The goal is to complete the extraction efficiently while minimizing pain, swelling, and post-operative complications.</p>
+
+<p>Marketplace Dentistry prioritizes patient comfort and safety, using gentle techniques and modern equipment to ensure a smooth procedure and minimal recovery time.</p>
+
+<h2>Recovery and Post-Extraction Care</h2>
+
+<p>Recovery after wisdom teeth extraction typically involves some swelling, mild pain, and limited jaw movement, which usually improves within a few days. Proper aftercare is essential to ensure healing and prevent complications such as infection or dry socket.</p>
+
+<p>Patients are advised to rest, maintain a soft-food diet, and avoid strenuous activity during the initial recovery period. Using ice packs, following prescribed medications, and maintaining oral hygiene are key steps to promoting healing and reducing discomfort.</p>
+
+<p>Marketplace Dentistry provides detailed post-operative instructions and remains available to address any concerns. Their patient-focused approach ensures that recovery is smooth, safe, and as comfortable as possible.</p>
+
+<h2>Risks and Complications</h2>
+
+<p>While wisdom teeth extraction is generally safe, it carries some potential risks, as with any surgical procedure. Possible complications include infection, excessive bleeding, nerve injury, dry socket, and swelling. Choosing an experienced oral surgeon and following pre- and post-operative instructions significantly reduces these risks.</p>
+
+<p>Marketplace Dentistry emphasizes patient safety and uses precise surgical techniques to minimize potential complications. Their professional care ensures that each extraction is performed to the highest standards, giving patients peace of mind throughout the procedure.</p>
+
+<h2>Benefits of Wisdom Teeth Extraction</h2>
+
+<p>Extracting problematic wisdom teeth provides several important benefits. It alleviates pain and discomfort, prevents overcrowding, reduces the risk of infection, and protects adjacent teeth from damage. Early removal can also help prevent more complex dental issues that could arise later in life.</p>
+
+<p>In addition to health benefits, extraction simplifies oral hygiene by eliminating hard-to-clean areas around partially erupted or impacted teeth. This can reduce the risk of cavities and gum disease, supporting long-term dental health.</p>
+
+<p>Marketplace Dentistry ensures that patients receive personalized care and effective wisdom teeth extraction solutions, maximizing these benefits while minimizing discomfort.</p>
+
+<h2>Choosing the Right Provider for Extraction</h2>
+
+<p>Selecting the right dental provider is critical for a successful wisdom teeth extraction. Patients should consider experience, reputation, use of modern technology, and commitment to personalized care. Scheduling a consultation and discussing treatment options can help you make an informed decision.</p>
+
+<p>Marketplace Dentistry is a trusted provider in wisdom teeth extraction, combining skilled oral surgeons, advanced equipment, and compassionate care. Their comprehensive approach ensures that each patient receives safe, efficient, and effective treatment tailored to their needs.</p>
+
+<h2>Cost and Insurance Considerations</h2>
+
+<p>The cost of wisdom teeth extraction can vary depending on factors such as the number of teeth being removed, the complexity of the procedure, and the type of anesthesia used. While this represents an investment, addressing problematic wisdom teeth early can prevent more costly and complicated dental treatments in the future.</p>
+
+<p>Marketplace Dentistry provides transparent cost information and guidance on insurance coverage and payment options, helping patients plan for their procedure with confidence and ease.</p>
+
+<h2>Conclusion</h2>
+
+<p>Wisdom teeth extraction is a vital dental procedure that can prevent pain, protect oral health, and improve overall comfort. With expert care from Marketplace Dentistry, patients can undergo the procedure safely, comfortably, and with confidence in long-term outcomes.</p>
+
+<p>By choosing a reputable provider, individuals can ensure that their wisdom teeth are extracted efficiently and with minimal complications, allowing them to maintain optimal oral health and enjoy a pain-free, fully functional smile.</p>
+    </section>
+
+    <section id="services" class="container">
+        <h2>Our Dental Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <i class="fas fa-tooth"></i>
+                <h3>Ceramic Dental Implants</h3>
+                <p>Metal-free, biocompatible ceramic implants that look and feel like natural teeth.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-teeth"></i>
+                <h3>Cosmetic Dentistry</h3>
+                <p>Transform your smile with veneers, whitening, and other cosmetic treatments.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-toothbrush"></i>
+                <h3>Family Dentistry</h3>
+                <p>Comprehensive dental care for patients of all ages, from children to seniors.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-teeth-open"></i>
+                <h3>Dental Implants</h3>
+                <p>Permanent tooth replacement solutions that restore function and aesthetics.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-x-ray"></i>
+                <h3>Preventive Care</h3>
+                <p>Regular checkups and cleanings to maintain optimal oral health.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-teeth"></i>
+                <h3>Emergency Dental</h3>
+                <p>Prompt care for dental emergencies and urgent treatments.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container">
+        <h2>Contact Our Dental Office</h2>
+        <div class="contact-block">
+            <p style="text-align: center; max-width: 700px; margin: 0 auto 2rem; color: var(--text);">We welcome new patients and offer flexible appointment times to accommodate your schedule. Contact us today to book your consultation.</p>
+            <div class="contact-info" style="text-align: center;">
+                <p><strong>Phone:</strong> +1 647-846-7201</p>
+                <p><strong>Email:</strong> info@marketplacedentistry.ca</p>
+                <p><strong>Address:</strong> 9360 Bathurst St. Unit #103, Vaughan ON L6A 4N9</p>
+            </div>
+            <div style="text-align: center; margin-top: 2rem;">
+                <a href="tel:+16478467201" class="btn">Call Now</a>
+            </div>
+        </div>
+        <div class="map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2877.296907929417!2d-79.4625085238128!3d43.849674371093464!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x882b2be5edc073ff%3A0x1fbb9c997b92b5c0!2s9360%20Bathurst%20St%20%23103%2C%20Maple%2C%20ON%20L6A%204N9%2C%20Canada!5e0!3m2!1sen!2s!4v1735370933053!5m2!1sen!2s" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About Us</h3>
+                    <p>Marketplace Dentistry provides high-quality dental care with a focus on patient comfort and satisfaction.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Service Areas</h3>
+                    <p>Vaughan</p>
+                    <p>Maple</p>
+                    <p>Thornhill</p>
+                    <p>Richmond Hill</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Office Hours</h3>
+                    <p>Mon-Fri: 9am - 7pm</p>
+                    <p>Sat: 9am - 3pm</p>
+                    <p>Sun: Emergency Only</p>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2023 Marketplace Dentistry. All rights reserved.
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
